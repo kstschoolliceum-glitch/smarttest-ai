@@ -6,7 +6,8 @@
   "scripts": {
     "test": "vitest run",
     "build": "tsc --noEmit && vite build --base=/smarttest-ai/",
-    "dev": "vite"
+    "dev": "vite",
+    "test:db": "node tests/database.mjs"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +20,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
     "@playwright/test": "^1.66.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
