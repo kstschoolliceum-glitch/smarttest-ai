@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
     "build": "tsc --noEmit && vite build --base=/smarttest-ai/",
     "dev": "vite"
   },
@@ -14,13 +14,17 @@
   "type": "commonjs",
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
+    "exceljs": "^4.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
     "typescript": "^7.0.2",
-    "vite": "^8.4.3"
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
   }
 }
